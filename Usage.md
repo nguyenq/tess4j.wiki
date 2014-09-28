@@ -18,11 +18,11 @@ Support for PDF documents is available through [GPL Ghostscript](http://sourcefo
 
 Images intended for OCR should have at least 200 DPI in resolution, typically 300 DPI, 1 bpp (bit per pixel) monochome or 8 bpp grayscale uncompressed TIFF or PNG format. PNG is usually smaller in size than other image formats and still keeps high quality due to its employing lossless data compression algorithms; TIFF has the advantage of the ability to contain multiple images (pages) in a file.
 
-References
+### References
 
-[Tesseract OCR](http://code.google.com/p/tesseract-ocr/)
-[Hacking TesseractHacking Tesseract](http://tesseract-ocr.repairfaq.org/)
-[Java Advanced Imaging Image I/O Tools](https://java.net/projects/jai-imageio)
-[Java Native Access (JNA)](https://github.com/twall/jna)
-[Dynamic-Link Library Search Order](http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586(v=vs.85).aspx)
-Tutorial: [Development with Tess4J in NetBeans, Eclipse, and command-line](http://tess4j.sourceforge.net/tutorial/)
+* [Tesseract OCR](http://code.google.com/p/tesseract-ocr/)
+* [Hacking TesseractHacking Tesseract](http://tesseract-ocr.repairfaq.org/)
+* [Java Advanced Imaging Image I/O Tools](https://java.net/projects/jai-imageio)
+* [Java Native Access (JNA)](https://github.com/twall/jna)
+* [Dynamic-Link Library Search Order](http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586(v=vs.85).aspx)
+* Tutorial: [Development with Tess4J in NetBeans, Eclipse, and command-line](http://tess4j.sourceforge.net/tutorial/)
