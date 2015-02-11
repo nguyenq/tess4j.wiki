@@ -1,3 +1,6 @@
+**This page in under construction.**  
+**Please be patient, we are gathering all the information together along testing.**
+
 Tess4J is being developed and tested with Java 32-bit on Windows and Linux.
 
 ## Instructions
