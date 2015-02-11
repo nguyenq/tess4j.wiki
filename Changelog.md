@@ -1,8 +1,8 @@
 Change Summary:
 
-### Version 2.0 Beta - 3 August 2014:
-* Upgrade to Tesseract 3.03 DLL r1127
-* Refactor
+**This page in under construction.**  
+**Please be patient, we are gathering all the information together along testing.**
+
 
 ### Version 1.3.0 - 23 July 2014:
 * Mavenized and hosted at [Maven Central Repository](http://search.maven.org/#search|ga|1|tess4j) and GitHub
