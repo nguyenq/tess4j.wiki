@@ -1,3 +1,6 @@
+**This page in under construction.**  
+**Please be patient, we are gathering all the information together along testing.**
+
 The following code example shows common usage of the library. Make sure *.dll and tessdata folder are in the same directory and the search path, and the .jar files are in the classpath.
 
     package net.sourceforge.tess4j.example;
