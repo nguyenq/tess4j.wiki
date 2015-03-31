@@ -48,6 +48,6 @@ public class TesseractExample {
 	}
 }
 ```
-More can be found under [UnitTest](http://sourceforge.net/p/tess4j/code/200/tree/Tess4J_3/trunk/test/net/sourceforge/tess4j/) package.
+More can be found under [UnitTest](https://github.com/nguyenq/tess4j/tree/master/src/test/java/net/sourceforge/tess4j) package.
 
 Tutorial: [Development with Tess4J in NetBeans, Eclipse, and Command-line](http://tess4j.sourceforge.net/tutorial/)
