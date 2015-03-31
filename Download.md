@@ -1,1 +1,0 @@
-* IDE Project Examples: https://sourceforge.net/projects/tess4j/files/examples/
