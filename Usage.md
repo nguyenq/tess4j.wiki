@@ -21,6 +21,10 @@ Support for PDF documents is available through [GPL Ghostscript](http://sourcefo
 
 Images intended for OCR should have at least 200 DPI in resolution, typically 300 DPI, 1 bpp (bit per pixel) monochome or 8 bpp grayscale uncompressed TIFF or PNG format. PNG is usually smaller in size than other image formats and still keeps high quality due to its employing lossless data compression algorithms; TIFF has the advantage of the ability to contain multiple images (pages) in a file.
 
+## Log4J
+As mentioned in [#13](https://github.com/nguyenq/tess4j/issues/13) some warnings can show up when using Tess4J. Depending on which project you have you may control the log messages by adding an log4j.properties file to it.
+Here an log4j.properties example:[tess4j/src/test/resources/log4j.properties](https://github.com/nguyenq/tess4j/blob/master/src/test/resources/log4j.properties)
+
 ### References
 
 * [Tesseract OCR](http://code.google.com/p/tesseract-ocr/)
