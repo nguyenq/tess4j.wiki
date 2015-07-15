@@ -1,5 +1,9 @@
 The following code example shows common usage of the library. Make sure *.dll and tessdata folder are in the same directory and the search path, and the .jar files are in the classpath.
 
+***
+_**Windows Dependency:**_ The Tesseract Binaries shipped with Tess4J depend on the Visual C++ Redistributable for VS2013. This dependency must have to be installed on a Windows Machine before running Tess4J.
+***
+
 ## JNA Interface Mapping Example
 ```java
 import java.io.File;
