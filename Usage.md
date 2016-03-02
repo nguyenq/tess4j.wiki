@@ -1,11 +1,8 @@
-**This page in under construction.**  
-**Please be patient, we are gathering all the information together along testing.**
-
-Tess4J is being developed and tested with Java 32-bit on Windows and Linux.
+Tess4J is being developed and tested on Windows and Linux.
 
 ## Instructions
 
-The Tesseract OCR DLL file, language data for English, and sample images are bundled with the program. [Language data packs](https://github.com/tesseract-ocr/tessdata) for Tesseract should be decompressed and placed into the `tessdata` folder.
+Tesseract, Leptonica, and Ghostscript 32- and 64-bit DLLs, language data for English, and sample images are bundled with the program. [Language data packs](https://github.com/tesseract-ocr/tessdata) for Tesseract should be downloaded and placed into the `tessdata` folder.
 
 Tesseract and Leptonica DLLs were built with VS2012/VS2013 and therefore depend on the [Visual C++ Redistributable for VS2012](http://www.microsoft.com/en-us/download/details.aspx?id=30679) or [Visual C++ Redistributable for VS2013](http://www.microsoft.com/en-au/download/details.aspx?id=40784).
 
