@@ -1,7 +1,7 @@
 The following code example shows common usage of the library. Make sure *.dll and tessdata folder are in the same directory and the search path, and the .jar files are in the classpath.
 
 ***
-_**Windows Dependency:**_ The Tesseract Binaries shipped with Tess4J depend on the Visual C++ Redistributable for VS2013. This dependency must have to be installed on a Windows Machine before running Tess4J.
+_**Windows Dependency:**_ The Tesseract Binaries shipped with Tess4J depend on the Visual C++ Redistributable for VS2013. This dependency needs to be installed on a Windows machine before running Tess4J.
 ***
 
 ## JNA Interface Mapping Example
@@ -16,7 +16,7 @@ public class TesseractExample {
 		/**
 		 * JNA Interface Mapping
 		**/
-		Tesseract instance = Tesseract.getInstance();
+		ITesseract instance = new Tesseract();
 		
 		/**
 		 * You either set your own tessdata folder with your custom language pack or
@@ -47,7 +47,7 @@ public class TesseractExample {
 		/**
 		* JNA Direct Mapping
 		**/
-		Tesseract1 instance = new Tesseract1();
+		ITesseract instance = new Tesseract1();
 		
         /**
 		 * You either set your own tessdata folder with your custom language pack or
