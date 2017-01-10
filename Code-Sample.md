@@ -22,7 +22,7 @@ public class TesseractExample {
 		 * You either set your own tessdata folder with your custom language pack or
 		 * use LoadLibs to load the default tessdata folder for you.
 		 **/
-		instance.setDatapath(LoadLibs.extractTessResources("tessdata").getAbsolutePath());
+		instance.setDatapath(LoadLibs.extractTessResources("tessdata").getParent());
 
 		try {
 			String result = instance.doOCR(imageFile);
@@ -53,7 +53,7 @@ public class TesseractExample {
 		 * You either set your own tessdata folder with your custom language pack or
 		 * use LoadLibs to load the default tessdata folder for you.
 		 **/
-		instance.setDatapath(LoadLibs.extractTessResources("tessdata").getAbsolutePath());
+		instance.setDatapath(LoadLibs.extractTessResources("tessdata").getParent());
 
 		try {
 			String result = instance.doOCR(imageFile);
@@ -81,7 +81,7 @@ public void testHOCRCreation() {
 	 * You either set your own tessdata folder with your custom language pack or
 	 * use LoadLibs to load the default tessdata folder for you.
 	 **/
-	instance.setDatapath(LoadLibs.extractTessResources("tessdata").getAbsolutePath());
+	instance.setDatapath(LoadLibs.extractTessResources("tessdata").getParent());
 
 	try {
 		/**
